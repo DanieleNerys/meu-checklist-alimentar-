@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#26734d">
+<title>Meu Checklist Alimentar</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">🥗</span><div><h1>Meu Checklist Alimentar</h1><p>Sua rotina, um dia de cada vez</p></div></div>
+  <button id="installBtn" class="secondary" hidden>Instalar aplicativo</button>
+</header>
+<main>
+  <section class="top-card">
+    <div class="date-row"><label for="dayDate">Escolha o dia</label><input type="date" id="dayDate"></div>
+    <div class="progress-head"><strong>Progresso do dia</strong><b id="progressText">0%</b></div>
+    <div class="track"><div id="progressBar"></div></div>
+    <p id="progressDetail" class="muted">0 de 0 refeições concluídas</p>
+  </section>
+  <section id="meals"></section>
+  <section class="notes card">
+    <h2>Observações do dia</h2>
+    <textarea id="notes" placeholder="Anote como foi sua alimentação hoje..."></textarea>
+    <p class="muted small">As marcações e observações ficam salvas neste aparelho.</p>
+  </section>
+  <section class="history card">
+    <h2>Resumo dos últimos 30 dias</h2>
+    <div id="historyList"></div>
+  </section>
+  <footer><button id="resetDay" class="secondary">Limpar marcações deste dia</button></footer>
+</main>
+<nav class="bottom-nav"><a href="#meals">Refeições</a><a href="#historyList">Histórico</a><a href="#notes">Observações</a></nav>
+<script src="app.js"></script>
+</body>
+</html>

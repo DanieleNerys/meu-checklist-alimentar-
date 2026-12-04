@@ -1,0 +1,21 @@
+MEU CHECKLIST ALIMENTAR
+
+O que está incluído:
+- Checklist por refeição baseado no plano alimentar informado.
+- Opções de substituição com seleção única nos grupos indicados.
+- Opção doce (panqueca) e substituição do jantar (hambúrguer).
+- Observações por dia.
+- Progresso diário e resumo dos últimos 30 dias.
+- Salvamento local no aparelho e suporte para instalação como PWA.
+
+COMO USAR
+1. Extraia todos os arquivos do ZIP.
+2. Publique a pasta em um serviço de hospedagem estática com HTTPS (por exemplo, GitHub Pages).
+3. Abra o endereço publicado no Chrome do Android.
+4. Use o menu do Chrome > "Instalar app" ou "Adicionar à tela inicial".
+
+IMPORTANTE
+- Não é um APK Android; é um aplicativo web instalável (PWA).
+- Para instalar e funcionar offline, precisa ser publicado em HTTPS.
+- Os dados ficam armazenados no navegador/aparelho. Limpar os dados do navegador pode apagá-los.
+- O app não substitui orientação profissional. As opções e quantidades reproduzem as informações fornecidas pelo usuário; confirme com seu nutricionista como combinar whey e escolhas alternativas.

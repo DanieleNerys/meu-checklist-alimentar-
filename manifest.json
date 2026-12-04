@@ -1,0 +1,10 @@
+{
+ "name":"Meu Checklist Alimentar",
+ "short_name":"Checklist Alimentar",
+ "description":"Checklist diário de refeições e acompanhamento alimentar.",
+ "start_url":"./index.html",
+ "display":"standalone",
+ "background_color":"#f5f8f5",
+ "theme_color":"#26734d",
+ "icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
